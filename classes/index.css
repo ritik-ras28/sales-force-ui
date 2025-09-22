@@ -1,0 +1,20 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+ 
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.colorFont{
+    color: rgb(0, 16, 235);
+    text-align: center;
+    font-weight: bold;
+}
+h4{
+    background-color: aqua;
+    padding: 5px;
+    margin: 10px;
+}
